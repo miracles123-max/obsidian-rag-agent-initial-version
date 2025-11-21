@@ -1,4 +1,5 @@
 # Obsidian RAG Agent
+##只是最初始的版本，没有考虑到obsidian的link feature，会在后面增加，initial version
 
 基于 Obsidian 笔记的检索增强生成（RAG）代理系统，使用 LangChain、ChromaDB 和 Moonshot AI 构建。
 
@@ -113,6 +114,8 @@ obsedian_rag_agent/
 ├── requirements.txt     # Python 依赖
 └── README.md           # 项目文档
 ```
+
+
 
 ## 注意事项
 
