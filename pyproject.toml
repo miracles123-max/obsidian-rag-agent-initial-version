@@ -1,0 +1,18 @@
+[project]
+name = "obsedian-rag-agent"
+version = "0.1.0"
+description = "基于 Obsidian 笔记的私有 RAG 代理，支持多轮对话和增量更新"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-classic>=1.0.0",
+    "langchain-openai>=0.2.0",
+    "langchain-text-splitters>=0.3.0",
+    "chromadb>=0.4.0",
+    "dashscope>=1.17.0",
+    "python-dotenv>=1.0.0",
+    "openai>=1.0.0",
+]
